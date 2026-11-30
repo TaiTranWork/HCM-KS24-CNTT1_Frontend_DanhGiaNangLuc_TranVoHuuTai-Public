@@ -1,0 +1,247 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+  background: #f4f5f7;
+}
+
+.header {
+  background: red;
+  color: #fff;
+}
+
+.header-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.main-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.page-header h1,
+.main-content>h1 {
+  font-size: 24px;
+}
+
+.page-header h1 {
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #1f2937;
+  font: inherit;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: red;
+  border-color: red;
+  color: #fff;
+}
+
+.btn-sm {
+  font-size: 13px;
+}
+
+.btn-danger {
+  color: red;
+  border-color: red;
+}
+
+.btn-danger-solid {
+  background: red;
+  border-color: red;
+  color: #fff;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.product-table th,
+.product-table td {
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.product-table th {
+  background: #f9fafb;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-active {
+  background: green;
+  color: #fff;
+}
+
+.badge-inactive {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+
+.out-of-stock {
+  color: red;
+}
+
+.state {
+  background: #fff;
+  text-align: center;
+}
+
+.state-error {
+  color: red;
+}
+
+.product-form {
+  background: #fff;
+}
+
+.form-field {
+  margin-bottom: 14px;
+}
+
+.form-field label {
+  display: block;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  font: inherit;
+}
+
+.field-error {
+  color: red;
+  font-size: 13px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 10;
+}
+
+.dialog {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.dialog p {
+  margin-top: 0;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media (max-width: 767px) {
+
+  .header-content,
+  .main-content {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .product-table,
+  .product-table tbody,
+  .product-table tr,
+  .product-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .product-table {
+    background: transparent;
+  }
+
+  .product-table thead {
+    display: none;
+  }
+
+  .product-table tr {
+    margin-bottom: 12px;
+    padding: 8px 16px;
+    background: #fff;
+    border-radius: 6px;
+  }
+
+  .product-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border: none;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .product-table td::before {
+    content: attr(data-label);
+    color: #6b7280;
+    text-align: left;
+    flex-shrink: 0;
+  }
+
+  .product-table .col-name {
+    font-weight: 600;
+  }
+}
