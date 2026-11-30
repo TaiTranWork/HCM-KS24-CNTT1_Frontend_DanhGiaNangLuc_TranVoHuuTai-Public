@@ -245,3 +245,45 @@ body {
     font-weight: 600;
   }
 }
+/* 4.3.1 – search & filters toolbar */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filter-search,
+.filter-select {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+
+.filter-search {
+  flex: 1 1 240px;
+}
+
+@media (max-width: 767px) {
+  .filter-search,
+  .filter-select {
+    flex: 1 1 100%;
+  }
+}
+
+/* 4.3.2 – pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.page-current {
+  min-width: 64px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
